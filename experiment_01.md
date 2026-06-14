@@ -35,3 +35,11 @@ Failure Modes
 Lessons
 
 (To be filled)
+
+
+## Day 1 Status
+
+Repository created and first commit pushed.
+
+Next step:
+Select one NMR + HRMS example for the first inverse-structure reasoning test.
